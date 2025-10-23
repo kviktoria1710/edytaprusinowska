@@ -1,0 +1,63 @@
+<!--#Кучерява Вікторія, П-31, ЛР6-->
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Обкладинки книг</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+
+        body {
+            background-color: #ffccff;
+            font-family: 'Times New Roman', serif;
+            color: #660066;
+        }
+
+        #photo_title {
+            color: purple;
+            font-size: 40px;
+            text-align: center;
+            padding-top: 10px;
+        }
+
+        .book_description {
+            font-style: italic;
+            font-weight: bold;
+            color: #660066;
+        }
+
+    </style>
+</head>
+<body>
+    <h1 id="photo_title">Обкладинки книг</h1>
+
+    <nav align="center">
+        <a href="index.html">Головна</a>
+        <a href="photo.html" class="active">Обкладинки книг</a>
+        <a href="novel.html">Сюжет роману «Opowiem o tobie gwiazdom»</a>
+    </nav>
+
+    <p align="center">
+        <img src="prusinowska_2.jpg" width="200" alt="Обкладинка роману «Opowiem o tobie gwiazdom»" usemap="#novel_map" class="book-cover"><br><span class="book_description">Обкладинка роману «Opowiem o tobie gwiazdom»</span>
+    </p>
+
+    <map name="novel_map">
+        <area shape="rect" coords="0,0,200,150" href="novel.html" alt="Перейти до сторінки Сюжет роману Едити Прусіновської «Opowiem o tobie gwiazdom»">
+        <area shape="circle" coords="100,225,50" href="index.html" alt="Перейти до розділу Книги на Головній сторінці">
+    </map>
+
+    <p align="center">
+        <img src="prusinowska_3.jpg" width="200" alt="Обкладинка роману «Truskawkowy blond»" class="book-cover"><br><span class="book_description">Обкладинка роману «Truskawkowy blond»</span>
+    </p>
+
+    <p align="center">
+        <img src="prusinowska_4.jpg" width="200" alt="Обкладинка роману «Krew, która nas dzieli»" class="book-cover"><br><span class="book_description">Обкладинка роману «Krew, która nas dzieli»</span>
+    </p>
+
+    <p align="center">
+        <img src="prusinowska_5.jpg" width="200" alt="Обкладинка роману «Jad, który w nas płynie»" class="book-cover"><br><span class="book_description">Обкладинка роману «Jad, który w nas płynie»</span>
+    </p>
+</body>
+</html>

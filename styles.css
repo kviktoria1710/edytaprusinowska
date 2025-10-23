@@ -1,0 +1,68 @@
+.book-cover {
+  border: 2px solid #bd64cc;
+  padding: 5px;
+  border-radius: 8px;
+  box-shadow: 3px 3px 5px rgba(0,0,0,0.2);
+}
+
+nav {
+  text-align: center;
+  font-family: Georgia, serif;
+  font-size: 20px;
+}
+
+nav a {
+  margin-right: 40px;
+  padding: 3px 5px;
+  border-radius: 4px;
+}
+
+nav a:last-child {
+  margin-right: 0;
+}
+
+nav a.active {
+  background-color: #f3e6ff;
+  border: 1px solid #e0b9f0;
+}
+
+a {
+  text-decoration: none;
+  color: #8B008B;
+}
+
+a:hover {
+  color: #2a004a;
+  text-decoration: underline;
+}
+
+body {
+  font-family: sans-serif;
+  color: #000;
+  margin: 0;
+  padding: 0;
+}
+
+.hr_style_1 {
+  height: 1px;
+  background-color: #2a004a;
+}
+
+.hr_style_2 {
+  height: 3px;
+  background-color: #bd64cc;
+}
+
+.hr_style_3 {
+  height: 5px;
+  background-color: #9519ad;
+  width: 50%;
+  margin: 20px auto 20px 0;
+}
+
+.hr_style_4 {
+  height: 2px;
+  background-color: #d796e0;
+  width: 70%;
+  margin: 20px 0 20px auto;
+}
